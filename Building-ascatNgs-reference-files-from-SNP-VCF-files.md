@@ -1,4 +1,4 @@
-Here we provide an example how to generate a SNP panel for a new sepcies/build based on SNP data.  A separate page describes how this can be done from a set of BAM files (for wildtype).
+Here we provide an example how to generate a SNP panel for a new species/build based on SNP data.  A separate page will describe how this can be done from a set of BAM files (for wildtype).
 
 ### Generating `SnpPositions.tsv`
 
