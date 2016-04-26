@@ -32,3 +32,14 @@ Now use the script to create the relevant files:
 
     $ perl ~/ascatNgs/perl/bin/utilities/ascatSnpPanelFromVcfs.pl mgp.v5.merged.snps_all.dbSNP142.vcf.gz > SnpPositions.tsv
 
+### Generating `SnpLoci.tsv`
+
+This is a simple format conversion:
+
+    $ cut -f 2,3 SnpPositions.tsv > SnpLoci.tsv
+
+### Generating `SnpGcCorrections.tsv`
+
+Calculates the GC fraction for various bin sizes around the loci.  This takes a few hours to run.
+
+    $ perl ~/ascatNgs/perl/bin/utilities/ascatSnpPanelGcCorrections.pl genome.fa SnpPositions.tsv > SnpGcCorrections.tsv
