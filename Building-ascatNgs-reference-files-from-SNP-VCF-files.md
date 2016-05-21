@@ -36,7 +36,7 @@ Now use the script to create the relevant files:
 
 This is a simple format conversion:
 
-    $ cut -f 2,3 SnpPositions.tsv > SnpLoci.tsv
+    $ cut -f 2,3 SnpPositions.tsv  | grep -v 'Position' > SnpLoci.tsv
 
 ### Generating `SnpGcCorrections.tsv`
 
