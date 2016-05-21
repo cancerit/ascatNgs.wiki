@@ -30,7 +30,7 @@ Download an appropriate SNP dataset.  In this case we want the merged data to en
 
 Now use the script to create the relevant files:
 
-    $ perl ~/ascatNgs/perl/bin/utilities/ascatSnpPanelFromVcfs.pl mgp.v5.merged.snps_all.dbSNP142.vcf.gz > SnpPositions.tsv
+    $ perl ~/ascatNgs/perl/bin/utilities/ascatSnpPanelFromVcfs.pl mgp.v5.merged.snps_all.dbSNP142.vcf.gz | grep -v '^MT' > SnpPositions.tsv
 
 ### Generating `SnpLoci.tsv`
 
