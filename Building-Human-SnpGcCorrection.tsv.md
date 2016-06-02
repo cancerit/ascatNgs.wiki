@@ -16,10 +16,12 @@ $ curl -sSL $TG_DATA | zgrep -F 'E_Multiple_observations' | grep -F 'TSA=SNV' |\
 
 This example filters on:
 
-| Field or info tag | Description | Value | 
-| --- | --- | --- |
-| CHROM | Chromosome/contig | completely numeric and X/Y|
-| POS | Minimum distance between events | 1000 |
-| INFO.E_Multiple_observations | SNP has evidence from multiple sources | presence |
-| INFO.TSA | Type of sequence alteration | SNV |
-| INFO.MAF | Minor Allele Fraction, in 1000 genomes this is the fraction of donors exhibiting the allele | 0.05 |
+| Field or info tag | Description | Value | Correlates to |
+| --- | --- | --- | --- |
+| INFO.E_Multiple_observations | SNP has evidence from multiple sources | presence | `zgrep -F 'E_Multiple_observations'` |
+| INFO.TSA | Type of sequence alteration | SNV | `grep -F 'TSA=SNV'` | 
+| CHROM | Chromosome/contig | completely numeric and X/Y| `next if($F[0] !~ m/^\d+$/ && $F[0] !~ m/^[XY]$/);` |
+| POS | Minimum distance between events | 1000 | `next if($F[0] eq $l_c && $F[1]-1000 < $l_p);` |
+| INFO.MAF | Minor Allele Fraction, in 1000 genomes this is the fraction of donors exhibiting the allele | 0.05 | `$F[7]=~m/MAF=([^;]+)/; next if($1 < 0.05);` |
+
+The table above is ordered as the command above is doing the filter to aid with understanding.
