@@ -33,3 +33,5 @@ This example filters on:
 | INFO.MAF | Minor Allele Fraction, in 1000 genomes this is the fraction of donors exhibiting the allele | 0.05 | `$F[7]=~m/MAF=([^;]+)/; next if($1 < 0.05);` |
 
 The table above is ordered as the command above is doing the filter to aid with understanding.
+
+Once complete (a few minutes) see [Convert SnpPositions.tsv to SnpGcCorrections.tsv](Convert-SnpPositions.tsv-to-SnpGcCorrections.tsv)
