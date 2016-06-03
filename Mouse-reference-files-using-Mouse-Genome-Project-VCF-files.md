@@ -1,4 +1,4 @@
-Here we provide an example how to generate a SNP panel for a new species/build based on SNP data.  A separate page will describe how this can be done from a set of BAM files (for wildtype).
+Here we provide an example how to generate a SNP panel for mouse using the [Mouse Genomes Project](http://www.sanger.ac.uk/science/data/mouse-genomes-project) VCF files.
 
 ### Generating `SnpPositions.tsv`
 
@@ -28,12 +28,10 @@ Download an appropriate SNP dataset.  In this case we want the merged data to en
       OR
     $ curl -sSL ftp://ftp-mouse.sanger.ac.uk/REL-1505-SNPs_Indels/mgp.v5.merged.snps_all.dbSNP142.vcf.gz > mgp.v5.merged.snps_all.dbSNP142.vcf.gz
 
-Now use the script to create the relevant files:
+Now use a script to create the relevant files:
 
     $ perl ~/ascatNgs/perl/bin/utilities/ascatSnpPanelFromVcfs.pl mgp.v5.merged.snps_all.dbSNP142.vcf.gz | grep -v '^MT' > SnpPositions.tsv
 
 ### Generating `SnpGcCorrections.tsv`
 
-Calculates the GC fraction for various bin sizes around the loci.  This takes a few hours to run.
-
-    $ perl ~/ascatNgs/perl/bin/utilities/ascatSnpPanelGcCorrections.pl genome.fa SnpPositions.tsv > SnpGcCorrections.tsv
+Please see [Convert SnpPositions.tsv to SnpGcCorrections.tsv](Convert-SnpPositions.tsv-to-SnpGcCorrections.tsv)
