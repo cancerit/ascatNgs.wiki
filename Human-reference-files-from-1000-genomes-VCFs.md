@@ -1,14 +1,12 @@
 # Original SNP based reference data
 
-The original data for `SnpGcCorrection.tsv` was generated using the SNP loci from the Affymetrix SNP 6.0 array.  This initial set has no chrY SNPs and can be downloaded [here](ftp://ftp.sanger.ac.uk/pub/cancer/support-files/CPIB/ascatNgs/Human/GRCh37/legacy/SnpGcCorrections.tsv.gz).
+The original data for `SnpGcCorrection.tsv` was generated using the SNP loci from the Affymetrix SNP 6.0 array.  This initial set has no chrY SNPs and can be downloaded [here](ftp://ftp.sanger.ac.uk/pub/cancer/support-files/CPIB/ascatNgs/Human/GRCh37/legacy/SnpGcCorrections.tsv.gz).  Please see the associated [README.txt](ftp://ftp.sanger.ac.uk/pub/cancer/support-files/CPIB/ascatNgs/Human/GRCh37/legacy/README.txt) for more details.
 
-An updated version including Y chromosome SNPs (from 1000 genomes project) can be downloaded [here](ftp://ftp.sanger.ac.uk/pub/cancer/support-files/CPIB/ascatNgs/Human/GRCh37/SnpGcCorrections.tsv.gz)
+An updated version using the 1000 genome phase 3 SNPs (including Y chromosome) is available [here](ftp://ftp.sanger.ac.uk/pub/cancer/support-files/CPIB/ascatNgs/Human/GRCh37/SnpGcCorrections.tsv.gz)
 
-# Alternate reference data
+# 1000 genome SNP panel generation
 
-If you wish it is possible to build a custom version using the [1000 genomes project](http://www.1000genomes.org/) dataset.  This gives a very similar result but is easier to use as genome builds change.
-
-A very simplistic approach would be:
+This describes the method used to generate the currently recommended `SnpGcCorrection.tsv` reference file:
 
 ````
 $ export TG_DATA=ftp://ftp.ensembl.org/pub/grch37/release-83/variation/vcf/homo_sapiens/1000GENOMES-phase_3.vcf.gz
