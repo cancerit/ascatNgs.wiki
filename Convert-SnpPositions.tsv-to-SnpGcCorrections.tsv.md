@@ -1,6 +1,6 @@
 Calculates the GC fraction for various bin sizes around the loci.  This takes several hours to run depending on the number of SNPs.
 
-    $ perl ~/ascatNgs/perl/bin/utilities/ascatSnpPanelGcCorrections.pl genome.fa SnpPositions.tsv > SnpGcCorrections.tsv
+    $ ascatSnpPanelGcCorrections.pl genome.fa SnpPositions.tsv > SnpGcCorrections.tsv
 
 You can split up the input file and make the job parallel with something along these lines:
 
@@ -14,7 +14,7 @@ $ split --number=l/10 -d SnpPositions.tsv splitPos/snpPos.
 Then auto generate the commands:
 
 ````
-$ ls -1 splitPos/ | xargs -I {} echo '(perl ~/ascatNgs/perl/bin/utilities/ascatSnpPanelGcCorrections.pl genome.fa splitPos/{} > splitGc/{}) >& splitGcLogs/{}.log &'
+$ ls -1 splitPos/ | xargs -I {} echo '(ascatSnpPanelGcCorrections.pl genome.fa splitPos/{} > splitGc/{}) >& splitGcLogs/{}.log &'
 ````
 
 Execute the resulting commands.
