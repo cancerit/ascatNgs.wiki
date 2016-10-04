@@ -2,6 +2,8 @@ Welcome to the ascatNgs wiki!
 
 We will aim to provide both FAQ and guides for generating custom SNP profiles on this site.
 
+_**!! This package is only suitable for WGS analysis, NOT WXS (exome/pulldown) !!**_
+
 ## General
 
 [Basic usage](Basic-usage)
