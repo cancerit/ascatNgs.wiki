@@ -27,7 +27,7 @@ The following page describes a generic way to create a custom `SnpGcCorrections.
 
  * [Reference files from normal sample data](Reference-files-from-normal-sample-data)
 
-### Generating species specific gender loci files
+### Generating species specific gender loci file
 If you wish the program to do automatic gender detection then specify gender loci file to option `-locus`  
 Create a species and build specific gender loci file in following format [ e.g., GRCh37d5_Y.loci]
 ```
