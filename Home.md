@@ -26,3 +26,15 @@ The pages listed here are tried and tested methods of generating `SnpGcCorrectio
 The following page describes a generic way to create a custom `SnpGcCorrections.tsv` from your own normal sample data.
 
  * [Reference files from normal sample data](Reference-files-from-normal-sample-data)
+
+### Generating species specific gender loci files
+If you wish the program to do automatic gender detection then specify gender loci file to option `-locus`  
+Create a species and build specific gender loci file in following format [ e.g., GRCh37d5_Y.loci]
+```
+Y       4546684
+Y       2934912
+Y       4550107
+Y       4549638
+``` 
+ 
+
