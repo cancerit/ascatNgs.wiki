@@ -10,6 +10,8 @@ _**!! This package is only suitable for WGS analysis, NOT WXS (exome/pulldown) !
 
 ## Reference data
 
+Please ensure that any reference files you use have the appropriate contig naming conventions.  The GRCh37 examples here do not have a `chr` prefix.  You can simply update the names appropriately.
+
 Reference files for Human GRCh37 can be found [here](ftp://ftp.sanger.ac.uk/pub/cancer/support-files/CPIB/ascatNgs/Human/GRCh37/).
 
 There are a couple of methods available to generate the relevant SNP loci.
