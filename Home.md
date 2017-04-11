@@ -6,6 +6,7 @@ _**!! This package is only suitable for WGS analysis, NOT WXS (exome/pulldown) !
 
 ## General
 
+[Current protocols in Bioinformatics paper](http://onlinelibrary.wiley.com/doi/10.1002/cpbi.17/full)
 [Basic usage](Basic-usage)
 
 ## Reference data
