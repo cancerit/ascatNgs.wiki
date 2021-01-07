@@ -16,6 +16,8 @@ Please ensure that any reference files you use have the appropriate contig namin
 
 Reference files for Human GRCh37 can be found [here](ftp://ftp.sanger.ac.uk/pub/cancer/support-files/CPIB/ascatNgs/Human/GRCh37/).
 
+For Human GRCh38 the relevant reference file can be obtained as described [here](https://github.com/cancerit/ascatNgs/issues/79#issuecomment-756138808)
+
 There are a couple of methods available to generate the relevant SNP loci.
 
 ### Generating reference files from public VCF datasets
