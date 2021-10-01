@@ -1,5 +1,3 @@
-There is currently a paper awaiting review for inclusion in Current Protocols in Bioinformatics which will give detailed information of the workflow.
-
 Basic usage only requires the user to construct a single command, run `ascat.pl` to see the command line options.  Running on a single core the analysis should complete in ~24 hours, however setting the `-cpus` option to 4 will drastically reduce the run-time of the early steps.
 
 ## Docker
